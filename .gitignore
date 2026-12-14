@@ -1,0 +1,11 @@
+.venv/
+.mpl/
+__pycache__/
+*.egg-info/
+*.pt
+data/
+build/
+dist/
+.*cache/
+*.npy
+

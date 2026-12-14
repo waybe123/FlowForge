@@ -1,0 +1,2 @@
+recursive-include examples *.py
+include CONTRIBUTING.md SECURITY.md CHANGELOG.md requirements-tested.txt
